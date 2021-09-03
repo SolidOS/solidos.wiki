@@ -7,16 +7,16 @@ The basic instructions for running setting up SolidOS can be found here https://
 The first few steps (1-4) are also included in the main documentation mentioned above.
 
 1. Clone the repo.
-2. Run the setup.
+2. Run the setup.\
     `npm run setup`
-3. Double check the setup completed correctly by running the watch.
+3. Double check the setup completed correctly by running the watch.\
     `npm run watch`
-4. Add any other pane or repo that will be modified. See example below.
+4. Add any other pane or repo that will be modified. See example below.\
     `npm run add solid-logic https://github.com/solid/solid-logic.git`
 
-5. Within the repo that should use a different branch, pull the desired branch.  See example below.
+5. Within the repo that should use a different branch, pull the desired branch.  See example below.\
     `cd workspaces/solid-ui && git checkout branch-name`
-6. Once that has been done for any repository using a different branch then run the following command from the main solidos directory.
+6. Once that has been done for any repository using a different branch then run the following command from the main solidos directory.\
     `npx lerna bootstrap --force-local`
 7. Lastly, the watch from Step 3 can be ran again and SolidOS will be up and running.
 
