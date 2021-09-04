@@ -10,3 +10,8 @@
    The first option is to just take the mashlib from solidos/workspaces/mashlib/dist/mashlib.js and copy it into workspaces/data-kitchen/assets and overwrite the mashlib.js in that directory. Otherwise the command ` ln -s mashlib/dist/mashlib.js data-kitchen/assets/mashlib.js` can be run from the workspaces directory.
 4. Now data-kitchen can start.\
     `npm run start`
+
+## Notes from Jeff : 
+
+    * once the auth-upgrade is complete, step three will no longer be necessary, it will link to the current versions of mashlib and CSS either in the data-kitche/node_modules folder or via lerna link to the mashlib and CSS folders
+    * you should edit the data-kitchen/kitchen.json configuration file to have the kitchen look at your file system rather than the boring default of the current directory
