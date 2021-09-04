@@ -13,5 +13,5 @@
 
 ## Notes from Jeff : 
 
-    * once the auth-upgrade is complete, step three will no longer be necessary, it will link to the current versions of mashlib and CSS either in the data-kitche/node_modules folder or via lerna link to the mashlib and CSS folders
-    * you should edit the data-kitchen/kitchen.json configuration file to have the kitchen look at your file system rather than the boring default of the current directory
+* once the auth-upgrade is complete, step three will no longer be necessary, it will link to the current versions of mashlib and CSS either in the data-kitche/node_modules folder or via lerna link to the mashlib and CSS folders
+* you should edit the data-kitchen/kitchen.json configuration file to have the kitchen look at your file system rather than the boring default of the current directory
