@@ -26,12 +26,3 @@ yes mostly if called through solid-logic
 - https://vineethbharadwaj.medium.com/m1-mac-switching-terminal-between-x86-64-and-arm64-e45f324184d9 
 - https://www.jurnalanas.com/node-js-mac-m1/
 
-# solid-ui tips
-### authorization and current user
-- webId's
-- login/logout
-### diagram
-### app management
-### UI concepts
-
-
