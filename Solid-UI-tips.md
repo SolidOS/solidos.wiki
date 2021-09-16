@@ -1,6 +1,7 @@
 # authorization and current user
 - webId's
 - login/logout
+- more: https://github.com/solid/solidos/blob/main/documentation/Using_Private_Resources_In_SolidOS.md
 # diagram
 # app management
 # UI concepts
