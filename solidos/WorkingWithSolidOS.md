@@ -1,4 +1,4 @@
-# Working with SolidOS
+# Developing with SolidOS
 
 
 The basic instructions for running setting up SolidOS can be found here https://github.com/solid/solidos. Due to the complexity of the repo there are times more information is needed. This document gives some more detail into what can be done to resolve issues that may arise.
