@@ -21,3 +21,6 @@ The first few steps (1-4) are also included in the main documentation mentioned 
 7. Lastly, the watch from Step 3 can be ran again and SolidOS will be up and running.
 
 Note: Once these steps have been followed changes can be made inside any workspaces/repo-name library or pane and the change should be immediately shown in SolidOS. Changes to node-solid-server are the only exception. In this case SolidOS may need to be restarted.
+
+** Running solidos on NSS locally on [localhost:8443 as multi-user](https://github.com/solid/solidos/issues/38#issuecomment-919186031)
+
