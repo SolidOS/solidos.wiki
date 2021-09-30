@@ -22,6 +22,13 @@ yes mostly if called through solid-logic
 - to check if it worked check with `arch` command in the terminal, the result should show `i386`
 - afterwards you can proceed to install other node versions:
 `nvm install 12.19.1` and `nvm install 13.14.0` and `nvm install 12.7.0`
+- it can be that mashlib does not build because of errors like 
+`ERROR in ./src/styles/index.scss (./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./src/styles/index.scss)
+    Module Error (from ./node_modules/sass-loader/dist/cjs.js):
+    Node Sass does not yet support your current environment: OS X Unsupported architecture (arm64) with Node.js 12.x
+    For more information on which environments are supported please see:
+    https://github.com/sass/node-sass/releases/tag/v6.0.1`
+In this case you need to run node itself in the right architecture with the command `node -p process.arch` -> has to display x64. Then you can go ahead and build mashlib again `npm run build`
 #### References:
 - https://vineethbharadwaj.medium.com/m1-mac-switching-terminal-between-x86-64-and-arm64-e45f324184d9 
 - https://www.jurnalanas.com/node-js-mac-m1/
