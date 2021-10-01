@@ -33,3 +33,11 @@ In this case you need to run node itself in the right architecture with the comm
 - https://vineethbharadwaj.medium.com/m1-mac-switching-terminal-between-x86-64-and-arm64-e45f324184d9 
 - https://www.jurnalanas.com/node-js-mac-m1/
 
+## Unauthorised error when you click LogIn
+If you get this error perhaps you have previously had a solidos running locally and in that case you need to delete your cache from localhost.
+
+## When you go to localhost:8443 in your browser you see .acl errors
+In this case it could be that something didn't build properly.  If you are running npm run watch look closely at your errors. Otherwise you can also go through all the repos solid-ui, solid-panes, mashlib installing and building verifying that it is successful. 
+
+## When building mashlib you receive a node sass binding type error.
+There were breaking changes to sass on node 13+. Currently you need to be on node version 12 in order to build mashlib, otherwise you are very likely to see these errors.
