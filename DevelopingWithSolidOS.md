@@ -27,5 +27,6 @@ Note: Once these steps have been followed changes can be made inside any workspa
 ## Running solidos on NSS locally on [localhost:8443 as multi-user](https://github.com/solid/solidos/issues/38#issuecomment-919186031)
 You have a full running multi-user local-server with access to the filesystem at /workspaces/solid and retained data.
 
-Change the cert location depending on your use case. 
+- Change the cert location depending on your use case.
+- nota : with the new auth-upgrade the logout may not log you really out. To logout do `https://<yourPod>.localhost:8443/logout`
 
