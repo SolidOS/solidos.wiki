@@ -41,3 +41,14 @@ In this case it could be that something didn't build properly.  If you are runni
 
 ## When building mashlib you receive a node sass binding type error.
 There were breaking changes to sass on node 13+. Currently you need to be on node version 12 in order to build mashlib, otherwise you are very likely to see these errors.
+
+## Setting up `nvm` to develop for SolidOS
+
+Many of the repositories used in this project rely upon [Node Version Manager](https://github.com/nvm-sh/nvm) to maintain the Node version used to build the project. Be sure to have it installed.
+
+These scripts assume that `~/.nvm/nvm.sh` is a script that is sourced and establishes the `nvm` shell functions. Depending on your `nvm` installation and OS, it may be necessary to manually create a symlink from `~/.nvm/nvm.sh` to your installed version of `nvm.sh`. For example, on macOS using [Homebrew](https://brew.sh), the following command will be sufficient to allow these SolidOS scripts to use `nvm`:
+
+```bash
+cd ~/.nvm
+ln -s /usr/local/opt/nvm/nvm.sh nvm.sh
+```
