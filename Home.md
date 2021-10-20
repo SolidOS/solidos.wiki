@@ -6,7 +6,7 @@ On the wiki you will find useful information while improving SolidOS. Check subp
 * [Data Kitchen know-how](https://github.com/solid/solidos/wiki/AddingDataKitchen)
 * General [FAQ](https://github.com/solid/solidos/wiki/FAQs)
 
-For a general overview about SolidOS, how to get started and how to contribute start at the [SolidOS readme](https://github.com/solid/solidos/blob/newReadme/README.md).
+For a general overview about SolidOS, how to get started, and how to contribute, start at the [SolidOS readme](https://github.com/solid/solidos/blob/newReadme/README.md).
 
 ## If you are looking for something else, let us try and guide you:
 
