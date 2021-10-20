@@ -1,8 +1,9 @@
-## Welcome to the solidos wiki!
-Check subpages for specific documentation.
-* [SolidOS specifics](https://github.com/solid/solidos/wiki/DevelopingWithSolidOS)
-* [Solid-ui specifics](https://github.com/solid/solidos/wiki/Solid-UI-tips)
-* [DataKitchen specifics](https://github.com/solid/solidos/wiki/AddingDataKitchen)
+## Welcome to the SolidOS wiki aka developer guide!
+
+On the wiki you will find useful information while improving SolidOS. Check subpages for specific documentation.
+* [SolidOS know-how](https://github.com/solid/solidos/wiki/DevelopingWithSolidOS)
+* [Solid-ui know-how](https://github.com/solid/solidos/wiki/Solid-UI-tips)
+* [Data Kitchen know-how](https://github.com/solid/solidos/wiki/AddingDataKitchen)
 * General [FAQ](https://github.com/solid/solidos/wiki/FAQs)
 
 For a general overview about SolidOS, how to get started and how to contribute start at the [SolidOS readme](https://github.com/solid/solidos/blob/newReadme/README.md).
