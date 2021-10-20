@@ -5,27 +5,25 @@ Check subpages for specific documentation.
 * [DataKitchen specifics](https://github.com/solid/solidos/wiki/AddingDataKitchen)
 * General [FAQ](https://github.com/solid/solidos/wiki/FAQs)
 
+For a general overview about SolidOS, how to get started and how to contribute start at the [SolidOS readme](https://github.com/solid/solidos/blob/newReadme/README.md).
 
-## About SolidOS
+## If you are looking for something else, let us try and guide you:
 
-#### The data browser hack: upgrading your browser
+- for learning about Solid read [about Solid](https://github.com/solid/solid) and visit [solidproject.org](https://solidproject.org);
+- to try out Solid head over to [getting started with Solid](https://solidproject.org/developers/tutorials/getting-started);
+- for how SolidOS works [visit the user guide](https://github.com/solid/userguide) and [SolidOS project Pod](https://solidos.solidcommunity.net/);
+- for the SolidOS stand-alone desktop app, visit [Data-Kitchen](https://github.com/solid/data-kitchen);
+- for how the community works, go over to [solid process](https://github.com/solid/process);
+- chat with others about Solid on the [forum](https://forum.solidproject.org/) and on [instant chats](https://gitter.im/solid/home);
+- join an event over at [Solid events](https://solidproject.org/events);
+- read the community code of conduct at [Solid CoC](https://github.com/solid/process/blob/main/code-of-conduct.md).
 
-This refers to a specific way in which the SolidOS is deployed for users who at first only have a conventional web browser - a hypertext browser not a data browser.  It is a hack -- in the original computing sense of a crafty, though not beautiful, little thing which gets the job done.
+## Further links:
 
-How does the data browser work?
-
-1. The user goes with a normal web browser to access some data object (like a to-do list).
-1. The server sees the browser doesn't understand the data natively.
-1. The server sends back a little placeholder HTML file, `databrowser.html`, instead of the data.
-1. The `databrowser.html` file loads the `mashlib.js` Javascript library, which can now understand the data.
-1. The `mashlib.js` then re-requests the original data, but accepting data formats.
-1. The server supplies the actual data of the to-do list or whatever it was.
-1. The `mashlib.js` code provides an editable visualization of the data.
-
-The mashlib human interface is *read-write*: where the user is allowed to edit: it lets them edit the data and create new things.  It is *live*, in that often the data browser signed up (using a websocket) for any changes which other users make, so users' screens are synchronized.
-
-A major limitation of the data browser hack is that current web browsers are made to distrust any code loaded from one domain that uses data from another domain.  This makes it hard, strangely complicated, and sometimes impossible to do some things.
-
-#### And Many More…
-
-In addition to the well-established deployment patterns above, there are many other ways of developing with SolidOS and the mashlib and we look forward to learning what is possible and needed.
+- [SolidOS goals & roadmap](https://solidos.solidcommunity.net/Team/docs/SolidOSNorthStar.html);
+- [SolidOS FAQs](https://github.com/solid/solidos/wiki/FAQs);
+- [SolidOS developer guide](https://github.com/solid/solidos/wiki);
+- report a problem for SolidOS by [creating a git issues](https://github.com/solid/solidos/issues);
+- have a new idea? Create a Solid [user story/new idea ticket](https://github.com/solid/user-stories);
+- latests [Solid specification](https://github.com/solid/solid-spec) and [Specification overview](https://solid.github.io/specification/);
+- [Solid history](https://gitlab.com/solid.community/support/-/wikis/Home/solid.community#solidcommunity).
