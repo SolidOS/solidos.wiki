@@ -1,18 +1,32 @@
-# Tips for developers
 This is intended to give some help when developing SolidOs. 
-## What is a store?
+# Generics
+## What is a store in SOlidOS code?
 A store is created by rdflib library ([see introduction](https://linkeddata.github.io/rdflib.js/Documentation/webapp-intro.html)). Synonyms are "kb" (knowledge base), LiveStore
 A store relates to a javascript object meant to manipulate RDF in memory.
-Basically it is an object organized to allow parsing through quads. A quad is a triple with a source document.
+Basically, it is an object organized to allow parsing through quads. A quad is a triple with a source document.
 
-## Is a store a cache system ?
+## Is a store a cache system?
 yes mostly if called through solid-logic
 
-## How to clean a document from a store
-### rdflib tips
-- webOperations : performs all HTTP fetch functions
-- fetcher.load : insert a web document to the store if not existing already
-- updater.update : update store data and write them back to the web
+# Code related 
+
+## rdflib way of working with data
+- webOperations: performs all HTTP fetch functions
+- fetcher.load: insert a web document to the store if not existing already
+- updater.update: update store data and write them back to the web
+
+# Setting up & first steps with SolidOS code
+
+## Setting up `nvm` to develop for SolidOS
+
+Many of the repositories used in this project rely upon [Node Version Manager](https://github.com/nvm-sh/nvm) to maintain the Node version used to build the project. Be sure to have it installed.
+
+These scripts assume that `~/.nvm/nvm.sh` is a script that is sourced and establishes the `nvm` shell functions. Depending on your `nvm` installation and OS, it may be necessary to manually create a symlink from `~/.nvm/nvm.sh` to your installed version of `nvm.sh`. For example, on macOS using [Homebrew](https://brew.sh), the following command will be sufficient to allow these SolidOS scripts to use `nvm`:
+
+```bash
+cd ~/.nvm
+ln -s /usr/local/opt/nvm/nvm.sh nvm.sh
+```
 
 ## How to run SolidOs on Apple M1 chip 16.09.21
 - currently SolidOS needs node 12.19.1 and node 13.14.0 and node 12.7.0 but M1 chip cannot install node < v14
@@ -39,20 +53,11 @@ If you get this error perhaps you have previously had a solidos running locally 
 ## When you go to localhost:8443 in your browser you see .acl errors
 In this case it could be that something didn't build properly.  If you are running npm run watch look closely at your errors. Otherwise you can also go through all the repos solid-ui, solid-panes, mashlib installing and building verifying that it is successful. 
 
+## Problems with running the modules
+If you for some reason aren't able to get your setup working, you should double-check that Lerna actually manages to bootstrap the repositories. One way of doing this is to check node_modules in one of them and verify that the dependency that should be bootstrapped is actually a symlink to the corresponding repository (e.g. check that `workspaces/mashlib/node_modules/solid-ui` links to `workspaces/solid-ui` ). If it doesn't, it is usually because of different version (e.g. mashlib expects a newer version of solid-ui than the one you have locally). Make sure that these are aligned, then bootstrap again by running `npm start` or do it manually with `npx lerna bootstrap` (must be run in the root of this repo).
+
+# Troubleshooting SolidOS dependencies
+
 ## When building mashlib you receive a node sass binding type error.
 There were breaking changes to sass on node 13+. Currently you need to be on node version 12 in order to build mashlib, otherwise you are very likely to see these errors.
 
-## Setting up `nvm` to develop for SolidOS
-
-Many of the repositories used in this project rely upon [Node Version Manager](https://github.com/nvm-sh/nvm) to maintain the Node version used to build the project. Be sure to have it installed.
-
-These scripts assume that `~/.nvm/nvm.sh` is a script that is sourced and establishes the `nvm` shell functions. Depending on your `nvm` installation and OS, it may be necessary to manually create a symlink from `~/.nvm/nvm.sh` to your installed version of `nvm.sh`. For example, on macOS using [Homebrew](https://brew.sh), the following command will be sufficient to allow these SolidOS scripts to use `nvm`:
-
-```bash
-cd ~/.nvm
-ln -s /usr/local/opt/nvm/nvm.sh nvm.sh
-```
-
-## Troubleshooting SolidOS dependencies
-
-If you for some reason aren't able to get your setup working, you should double-check that Lerna actually manages to bootstrap the repositories. One way of doing this is to check node_modules in one of them and verify that the dependency that should be bootstrapped is actually a symlink to the corresponding repository (e.g. check that `workspaces/mashlib/node_modules/solid-ui` links to `workspaces/solid-ui` ). If it doesn't, it is usually because of different version (e.g. mashlib expects a newer version of solid-ui than the one you have locally). Make sure that these are aligned, then bootstrap again by running `npm start` or do it manually with `npx lerna bootstrap` (must be run in the root of this repo).
