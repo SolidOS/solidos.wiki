@@ -43,6 +43,18 @@ ln -s /usr/local/opt/nvm/nvm.sh nvm.sh
     For more information on which environments are supported please see:
     https://github.com/sass/node-sass/releases/tag/v6.0.1`
 In this case, you need to run node itself in the right architecture with the command `node -p process.arch` -> has to display x64. Then you can go ahead and build mashlib again `npm run build`
+In short:
+» nvm use 15
+Now using node v15.14.0 (npm v7.7.6)
+» arch -x86_64 zsh
+» arch
+i386
+» node
+Welcome to Node.js v15.14.0.
+Type ".help" for more information.
+> process.arch
+'x64'
+>
 #### References:
 - https://vineethbharadwaj.medium.com/m1-mac-switching-terminal-between-x86-64-and-arm64-e45f324184d9 
 - https://www.jurnalanas.com/node-js-mac-m1/
