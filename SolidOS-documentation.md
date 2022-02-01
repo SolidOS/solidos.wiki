@@ -2,5 +2,18 @@
 ## SolidOS general presentation (talks, videos)
 ## API (rdflib, solid-ui)
 ## technical (style, developers recommendations)
-## data models and ontologies
+- solid-ui 
+  - [code](https://github.com/solid/solid-ui/blob/main/Documentation/developers/code_README.md),
+  - [testing](https://github.com/solid/solid-ui/blob/main/Documentation/developers/testing_README.md)
+- SolidOS
+  - [architecture](https://github.com/solid/solidos/blob/main/documentation/architecture.md)
+  - [private resource](https://github.com/solid/solidos/blob/main/documentation/Using_Private_Resources_In_SolidOS.md)
+  - [alternate fetches](https://github.com/solid/solidos/blob/main/documentation/alternate-fetches.md)
+  - [apps data models](https://github.com/solid/solid-panes/blob/main/Documentation/conventions.html)
+  - [visual language](https://github.com/solid/solid-panes/blob/main/Documentation/VisualLanguage.html)
+## developping with RDF https://forum.solidproject.org/t/is-rdf-hard/5056/31?u=bourgeoa
+## ontology sources : 
+  - [solid-namespace](https://github.com/solid/solid-namespace)
+  - ontologies : where to look https://forum.solidproject.org/t/is-rdf-hard/5056/9?u=bourgeoa
+  - http/https [W3C blob](https://www.w3.org/blog/2016/05/https-and-the-semantic-weblinked-data/) [solid discussion](https://github.com/solid/solid-namespace/issues/21)
 ## demos
