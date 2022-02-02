@@ -8,10 +8,12 @@
   - [testing](https://github.com/solid/solid-ui/blob/main/Documentation/developers/testing_README.md)
 - SolidOS
   - [architecture](https://github.com/solid/solidos/blob/main/documentation/architecture.md)
-  - [private resource](https://github.com/solid/solidos/blob/main/documentation/Using_Private_Resources_In_SolidOS.md)
-  - [alternate fetches](https://github.com/solid/solidos/blob/main/documentation/alternate-fetches.md)
   - [apps data models](https://github.com/solid/solid-panes/blob/main/Documentation/conventions.html)
   - [visual language](https://github.com/solid/solid-panes/blob/main/Documentation/VisualLanguage.html)
+- authenticated-fetch
+    - [private resource](https://github.com/solid/solidos/blob/main/documentation/Using_Private_Resources_In_SolidOS.md)
+    - [alternate fetches](https://github.com/solid/solidos/blob/main/documentation/alternate-fetches.md)
+    - [rdflib authentication & alternate fetches](https://linkeddata.github.io/rdflib.js/Documentation/alternate-fetches.md)
 ## developping with RDF
 - [forum discussion](https://forum.solidproject.org/t/is-rdf-hard/5056/31?u=bourgeoa)
 - ontology sources : 
