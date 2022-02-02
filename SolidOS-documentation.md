@@ -1,6 +1,8 @@
 
 ## SolidOS general presentation (talks, videos)
+- SolidWorld Timea
 - [Forms talk](https://solid.github.io/solid-ui/Documentation/talks/FormsTalk.html#(1))
+- [Jackson channel](https://www.youtube.com/channel/UCMVpUX6URfy5SnRn9OWteyQ)
 ## API (rdflib, solid-ui)
 ## technical (style, developers recommendations)
 - solid-ui 
