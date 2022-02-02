@@ -1,5 +1,6 @@
 
 ## SolidOS general presentation (talks, videos)
+https://solid.github.io/solid-ui/Documentation/talks/FormsTalk.html#(1)
 ## API (rdflib, solid-ui)
 ## technical (style, developers recommendations)
 - solid-ui 
