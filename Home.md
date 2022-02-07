@@ -29,3 +29,4 @@ For a general overview about SolidOS, how to get started, and how to contribute,
 - have a new idea? Create a Solid [user story/new idea ticket](https://github.com/solid/user-stories);
 - latests [Solid specification](https://github.com/solid/solid-spec) and [Specification overview](https://solid.github.io/specification/);
 - [Solid history](https://gitlab.com/solid.community/support/-/wikis/Home/solid.community#solidcommunity).
+- [Glossary](https://github.com/solid/solidcommunity.net/wiki/Glossary) of frequent terms used in Solid
