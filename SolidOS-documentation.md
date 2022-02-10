@@ -9,7 +9,7 @@
   - [code](https://github.com/solid/solid-ui/blob/main/Documentation/developers/code_README.md),
   - [testing](https://github.com/solid/solid-ui/blob/main/Documentation/developers/testing_README.md)
 - SolidOS
-  - [architecture](https://github.com/solid/solidos/blob/main/documentation/architecture.md)
+  - [architecture](https://github.com/solid/solidos/blob/main/documentation/architecture.svg)
   - [apps data models](https://github.com/solid/solid-panes/blob/main/Documentation/conventions.html)
   - [visual language](https://github.com/solid/solid-panes/blob/main/Documentation/VisualLanguage.html)
 - authenticated-fetch
