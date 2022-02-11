@@ -10,7 +10,7 @@
   - [testing](https://github.com/solid/solid-ui/blob/main/Documentation/developers/testing_README.md)
 - SolidOS
   - [architecture](https://github.com/solid/solidos/blob/main/documentation/architecture.svg)
-  - [apps data models](https://github.com/solid/solid-panes/blob/main/Documentation/conventions.html)
+  - [apps data models](https://github.com/solid/solid-panes/blob/main/Documentation/conventions.md)
   - [visual language](https://github.com/solid/solid-panes/blob/main/Documentation/VisualLanguage.html)
 - authenticated-fetch
     - [private resource](https://github.com/solid/solidos/blob/main/documentation/Using_Private_Resources_In_SolidOS.md)
