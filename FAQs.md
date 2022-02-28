@@ -44,16 +44,19 @@ ln -s /usr/local/opt/nvm/nvm.sh nvm.sh
     https://github.com/sass/node-sass/releases/tag/v6.0.1`
 In this case, you need to run node itself in the right architecture with the command `node -p process.arch` -> has to display x64. Then you can go ahead and build mashlib again `npm run build`
 
-In short:
+IN a NUTSHELL:
 
-`» nvm use 15`
+`$env /usr/bin/arch -x86_64 /bin/zsh —-login`
 
-`Now using node v15.14.0 (npm v7.7.6)`
-`» arch -x86_64 zsh`
+to check if it worked:
 
 `» arch`
 
+MUST show:
+
 `i386`
+
+and then maybe you also need:
 
 `» node`
 
@@ -62,6 +65,8 @@ In short:
 `Type .help for more information.`
 
 `> process.arch`
+
+MUST show:
 
 'x64'
 
