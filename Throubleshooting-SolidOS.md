@@ -1,4 +1,4 @@
-# Throubleshoothing SolidOS
+# Throubleshooting SolidOS
 
 ## Cannot read property of undefined (reading 'includes') upon login on NSS
 - if you see the following alert error message
