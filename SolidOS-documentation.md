@@ -7,8 +7,8 @@
 
 ## Technical topics (style, developers recommendations)
 - SolidOS stack guidelines
-  - [coding guidelines](https://github.com/SolidOS/solidos/blob/main/documentation/guidelines/coding_guidelines.md);
-  - [testing guidelines](https://github.com/SolidOS/solidos/blob/main/documentation/guidelines/testing_guidelines.md);
+  - [coding guidelines](https://github.com/SolidOS/solidos/blob/main/documentation/guidelines/coding_guidelines.md)
+  - [testing guidelines](https://github.com/SolidOS/solidos/blob/main/documentation/guidelines/testing_guidelines.md)
   - [dependency and release guidelines](https://github.com/SolidOS/solidos/blob/main/documentation/guidelines/dependencies_and_release_guidelines.md).
 - SolidOS
   - [SolidOS architecture](https://github.com/SolidOS/solidos/blob/main/documentation/resources/architecture.svg)
