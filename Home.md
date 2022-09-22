@@ -30,3 +30,9 @@ For a general overview about SolidOS, how to get started, and how to contribute,
 - latests [Solid specification](https://github.com/solid/solid-spec) and [Specification overview](https://solid.github.io/specification/);
 - [Solid history](https://gitlab.com/solid.community/support/-/wikis/Home/solid.community#solidcommunity).
 - [Glossary](https://github.com/solid/solidcommunity.net/wiki/Glossary) of frequent terms used in Solid
+
+### solid documentation
+
+- HTTP FILE dual mapping : https://www.w3.org/DesignIssues/HTTPFilenameMapping.html
+- [specification](https://solidproject.org/TR/)
+- https://solidproject.org/
