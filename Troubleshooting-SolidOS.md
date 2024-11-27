@@ -67,6 +67,9 @@ In this case, it could be that something didn't build properly.  If you are runn
 ## Problems with running the modules
 If you for some reason aren't able to get your setup working, you should double-check that Lerna actually manages to bootstrap the repositories. One way of doing this is to check node_modules in one of them and verify that the dependency that should be bootstrapped is actually a symlink to the corresponding repository (e.g. check that `workspaces/mashlib/node_modules/solid-ui` links to `workspaces/solid-ui` ). If it doesn't, it is usually because of different version (e.g. mashlib expects a newer version of solid-ui than the one you have locally). Make sure that these are aligned, then bootstrap again by running `npm start` or do it manually with `npx lerna bootstrap` (must be run in the root of this repo).
 
+## ValueError: invalid mode: 'rU' while trying to load binding.gyp
+If you get this error on MacOS with Python v3.11 during `npm run setup`, install Python 3.10 (for instance using `pyenv`) and try again.
+
 # Troubleshooting SolidOS dependencies
 
 ## When building mashlib you receive a node sass binding type error.
