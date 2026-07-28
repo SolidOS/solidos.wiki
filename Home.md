@@ -6,7 +6,7 @@ On the wiki you will find useful information while improving SolidOS. Check subp
 * [3. Data Kitchen know-how](https://github.com/solid/solidos/wiki/3.-Data-Kitchen-know-how)
 * [4. Solid Servers know-how](https://github.com/solid/solidos/wiki/4.-Solid-Servers-know-how)
 * [5. staging branch and CI](https://github.com/solid/solidos/wiki/5.-staging-ci-know-how)
-* [6. test‐servers‐know‐how](https://github.com/solid/solidos/wiki/[6.-test‐servers‐know‐how)
+* [6. test‐servers‐know‐how](https://github.com/solid/solidos/wiki/6.-test‐servers‐know‐how)
 * General [FAQ](https://github.com/solid/solidos/wiki/FAQs)
 
 For a general overview about SolidOS, how to get started, and how to contribute, start at the [SolidOS readme](https://github.com/solid/solidos/blob/newReadme/README.md).
